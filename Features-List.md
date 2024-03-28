@@ -1,5 +1,6 @@
 # List of features/requirements
 
+[Create an account](https://github.com/VMironiuk/BeChatted-Client/blob/13da1d42c6e91d411a965997e19ddaeecbbaaae2/Spec/create-account/create-account.md)
 * [Create an account](BeChatted-Client/Specs/create-account/create-account.md)
 * [User login](user-login.md)
 * [User logout](user-logout.md)
