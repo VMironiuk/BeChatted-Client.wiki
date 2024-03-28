@@ -1,6 +1,6 @@
 # List of features/requirements
 
-* [Create an account](Specs/create-account/create-account.md)
+* [Create an account](BeChatted-Client/Specs/create-account/create-account.md)
 * [User login](user-login.md)
 * [User logout](user-logout.md)
 * [Create a channel](create-channel.md)
